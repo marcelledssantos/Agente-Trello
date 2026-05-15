@@ -216,3 +216,70 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# =========================
+# Projeto ADK / Trello
+# =========================
+
+# Variáveis sensíveis
+.env
+.env.*
+*.env
+
+# Ambientes virtuais
+.lab-dio/
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build
+dist/
+build/
+
+# Coverage
+.coverage
+htmlcov/
+
+# SQLite
+*.sqlite3
+*.db
+
+# Secrets / tokens
+secrets.json
+credentials.json
+token.json
+
+# ADK
+.adk/
+.sessions/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Linux
+*~
+
+# Trello local dumps
+trello_backup/
